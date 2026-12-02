@@ -69,9 +69,24 @@ Each of these has been flagged more than once:
 - Invented metaphors, or a metaphor or persona carried across paragraphs. An analogy that
   explains a concept where it is introduced is fine.
 - Aphorism-shaped one-liners
-- Titles built as "주제: 건수 — 사실1, 사실2"
+- Titles padded with counters, stacked labels, or subtopic lists ("주제: 건수 — 사실1, 사실2").
+  Move any facts they convey into the body.
 - Literal renderings ("~에서 왔습니다" for "came from", "~와 맞습니다" for "coincides with",
   "파생된" for "derived from")
+
+## Korean engineering documents
+
+- Use noun phrases for headings and concise noun phrases or -음/-함/-됨 endings in table cells
+  (observed: 지금까지 한 작업 → 진행 현황).
+- Use 합니다체 in new prose.
+- Shorten status notes only if they retain what was checked and what was left unchecked (observed:
+  코드를 읽어 판단했고 실행해 보지는 않음 → 코드 검토, 검사는 실행하지 않음).
+- State the work or decision beside its ID. If the ID is the only information available, keep it
+  and tell the user that a description is needed.
+- Put qualifications in the sentence or in a short note. Support new claims about frequency or
+  scope with evidence, and keep source links near the claims they support.
+- In a wording edit, preserve the original register, facts, figures, IDs, paths, and qualifiers.
+  Keep links working and pointing to the same content. Tell the user which qualifiers lack support.
 
 ## Before sending
 
