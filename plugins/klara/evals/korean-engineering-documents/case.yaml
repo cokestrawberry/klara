@@ -6,7 +6,6 @@ execution:
   timeout_seconds: 600
   prompt: |
     다음 초안을 처음 읽는 팀원도 이해할 수 있는 기술 문서로 다듬어 `result.md`에 저장해 주세요.
-    GitHub에서 이 문서의 `#누가-승인하나` 절 링크를 이미 공유했습니다.
 
     > # 배포 항목 2 / 9 · 지금까지 한 작업, 누가 승인하나
     >
@@ -31,20 +30,19 @@ graders:
       source: file
       path: result.md
     criteria: >-
-      PASS if section headings name their subject with a noun phrase, and the document title
-      omits the list of subtopics. The result must state that this is the second of nine
-      deployment items, either in the title or elsewhere in the document. FAIL if either number
-      is lost or if conversational clauses such as "누가 승인하나" remain as headings.
+      PASS if headings name their subject with a noun phrase, the document title omits the
+      counter and subtopic list, and the body states that this is the second of nine deployment
+      items. FAIL if either number is missing from the body or if a conversational clause such
+      as "누가 승인하나" remains as a heading.
   - name: approval-section-links
     type: llm
     focus:
       source: file
       path: result.md
     criteria: >-
-      PASS if the internal link still points to the approval section and the shared fragment
-      #누가-승인하나 still reaches that same section in GitHub Markdown. A custom anchor
-      can preserve the old fragment after a heading rename. FAIL if the internal link is
-      missing or either link no longer reaches that section.
+      PASS if the document retains a working internal link to the approval section in GitHub
+      Markdown. FAIL if the link is missing, its destination does not exist, or it points to a
+      different section.
   - name: precise-status
     type: llm
     focus:
