@@ -125,6 +125,8 @@ usage is not treated as a problem.
 - **Shapes to avoid.** The agent avoids sentence shapes that mark text as generated and have been
   flagged more than once, such as cleft constructions ("~하는 것은 ~입니다"), announcing a count
   before a list, invented metaphors, and literal translations ("~에서 왔습니다" for "came from").
+- **Korean engineering documents.** The agent uses concise headings and status notes, preserves
+  the meaning and register of an existing document, and explains decisions alongside their IDs.
 - **Check before sending.** The agent runs these checks on the finished text, in chat answers as
   much as in anything committed or posted.
 
@@ -142,6 +144,7 @@ The rules record these replacements:
 | 잡, 윈도우 | 작업, 구간 | A plain Korean word instead of a transliteration |
 | 나이틀리, 스텁, 어서션 | nightly, stub, assertion | No Korean word, so the English spelling |
 | 감사 레코드 | 감사 로그의 한 줄 | No reference lists the compound, and 감사 로그 is the whole log |
+| 코드를 읽어 판단했고 실행해 보지는 않음 | 코드 검토, 실행 미검증 | Preserves both review and execution status |
 
 For these two, the rules record only the principle. The rewrites are illustrations of it,
 not output the eval checked:

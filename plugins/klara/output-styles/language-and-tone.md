@@ -69,24 +69,25 @@ Each of these has been flagged more than once:
 - Invented metaphors, or a metaphor or persona carried across paragraphs. An analogy that
   explains a concept where it is introduced is fine.
 - Aphorism-shaped one-liners
-- Titles built as "주제: 건수 — 사실1, 사실2"
+- Titles built as "주제: 건수 — 사실1, 사실2", or padded with counters, stacked labels, or subtopic lists
+  that only repeat the body (observed: "항목 2 / 9 · 출처: …")
 - Literal renderings ("~에서 왔습니다" for "came from", "~와 맞습니다" for "coincides with",
   "파생된" for "derived from")
 
 ## Korean engineering documents
 
-- Use a noun phrase that names the subject of each section. Omit decorative counters, stacked
-  labels, and lists of subtopics that repeat the body.
-- Use noun phrases or concise -음/-함/-됨 forms in headings and table cells, and 합니다체 in
-  prose. Shorten status notes only if the short form preserves what was checked and what remains
-  unchecked. For example, write `코드 검토, 실행 미검증` if the code was reviewed without running it.
-- Name the action or state precisely. Use the references above when a colloquial verb or a
-  translated expression leaves the meaning unclear.
-- Describe the work, decision, or finding so that readers can understand it without the ticket or
-  checklist. Put any relevant internal ID beside that description.
-- Put qualifications in the sentence or in a short note. Keep claims about frequency or scope
-  only when the evidence supports them, and place source links next to the claims they support.
-- When editing wording, preserve facts, figures, identifiers, file paths, and links.
+- Use noun phrases for headings and concise noun phrases or -음/-함/-됨 endings in table cells
+  (observed: 지금까지 한 작업 → 진행 현황).
+- Use 합니다체 in new prose. In an existing document, preserve its register unless asked to change it.
+- Shorten status notes only if they retain what was checked and what was left unchecked (observed:
+  코드를 읽어 판단했고 실행해 보지는 않음 → 코드 검토, 실행 미검증).
+- Name the action or state precisely using the references above.
+- State the work or decision beside its ID. If the ID is the only information available, keep it
+  and tell the user that a description is needed.
+- Put qualifications in the sentence or in a short note. Support new claims about frequency or
+  scope with evidence. In a wording edit, preserve unsupported qualifiers and flag them to the user.
+- Keep source links near the claims they support. In a wording edit, preserve facts, figures, IDs,
+  paths, and links.
 
 ## Before sending
 
