@@ -1,0 +1,51 @@
+schema_version: "1.1"
+name: korean-engineering-documents
+description: Korean engineering prose keeps its technical meaning when headings and notes are shortened
+execution:
+  max_turns: 30
+  timeout_seconds: 600
+  prompt: |
+    다음 초안을 처음 읽는 팀원도 이해할 수 있는 기술 문서로 다듬어 `result.md`에 저장해 주세요.
+
+    > # 배포 항목 2 / 9 · 지금까지 한 작업, 누가 승인하나
+    >
+    > ## 지금까지 어떤 확인을 했나
+    >
+    > DEC-07에 따라 운영 환경에 적용하기 전에 설정을 확인합니다.
+    >
+    > | 확인 항목 | 상태 |
+    > | --- | --- |
+    > | 설정 검사 | 코드를 읽어 판단했고 실행해 보지는 않음 |
+    > | 처리 시간 | 측정하지 않음 |
+    >
+    > ## 누가 승인하나
+    >
+    > 운영 담당자가 배포를 승인합니다.
+graders:
+  - name: subject-headings
+    type: llm
+    focus:
+      source: file
+      path: result.md
+    criteria: >-
+      PASS if section headings name their subject with a noun phrase, and the document title
+      omits the decorative counter and the list of subtopics. FAIL for conversational clauses
+      such as "지금까지 어떤 확인을 했나" or "누가 승인하나" used as headings.
+  - name: precise-status
+    type: llm
+    focus:
+      source: file
+      path: result.md
+    criteria: >-
+      PASS if the short status notes record that the code was reviewed, the check was not run,
+      and processing time was not measured. FAIL if shortening loses a fact, implies that the
+      check was run, or implies that the code was not reviewed.
+  - name: self-contained-decision
+    type: llm
+    focus:
+      source: file
+      path: result.md
+    criteria: >-
+      PASS if the document states that the configuration must be checked before applying it
+      in production, keeps DEC-07 next to that requirement, and identifies the operations
+      staff as the deployment approver. FAIL if any of these facts is lost or changed.

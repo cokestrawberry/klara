@@ -73,6 +73,21 @@ Each of these has been flagged more than once:
 - Literal renderings ("~에서 왔습니다" for "came from", "~와 맞습니다" for "coincides with",
   "파생된" for "derived from")
 
+## Korean engineering documents
+
+- Use a noun phrase that names the subject of each section. Omit decorative counters, stacked
+  labels, and lists of subtopics that repeat the body.
+- Use noun phrases or concise -음/-함/-됨 forms in headings and table cells, and 합니다체 in
+  prose. Shorten status notes only if the short form preserves what was checked and what remains
+  unchecked. For example, write `코드 검토, 실행 미검증` if the code was reviewed without running it.
+- Name the action or state precisely. Use the references above when a colloquial verb or a
+  translated expression leaves the meaning unclear.
+- Describe the work, decision, or finding so that readers can understand it without the ticket or
+  checklist. Put any relevant internal ID beside that description.
+- Put qualifications in the sentence or in a short note. Keep claims about frequency or scope
+  only when the evidence supports them, and place source links next to the claims they support.
+- When editing wording, preserve facts, figures, identifiers, file paths, and links.
+
 ## Before sending
 
 Run every check above on the finished text, in chat answers as much as in anything committed or
