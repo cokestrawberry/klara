@@ -1,7 +1,7 @@
 {
   "name": "klara",
   "description": "Korean and English wording checked against references instead of intuition",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "hooks": {
     "hooks": {
       "SessionStart": [

@@ -1,7 +1,7 @@
 {
   "name": "klara",
   "description": "Output style for Korean and English wording checked against references instead of intuition",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "cokestrawberry"
   },
