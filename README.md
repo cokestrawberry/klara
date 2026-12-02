@@ -165,7 +165,8 @@ would in a normal session:
 ```sh
 claude plugin eval plugins/klara --no-publish --allow-tools Bash Write \
   "WebFetch(domain:terms.tta.or.kr)" "WebFetch(domain:pascal.computer.org)" \
-  "WebFetch(domain:stdict.korean.go.kr)" "WebFetch(domain:opendict.korean.go.kr)" \
+  "WebFetch(domain:stdict.korean.go.kr)" "WebFetch(domain:kdict.korean.go.kr)" \
+  "WebFetch(domain:opendict.korean.go.kr)" \
   "WebFetch(domain:oxfordlearnersdictionaries.com)" \
   "WebFetch(domain:www.oxfordlearnersdictionaries.com)"
 ```
