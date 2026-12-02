@@ -28,7 +28,7 @@ function Measure-Claude {
     Copy-Item $control (Join-Path $plugin 'evals/control') -Recurse
     $eval = @('plugin', 'eval', $plugin, '--runs', $Runs, '--model', $Model, '--threshold', '0',
         '--no-publish', '--trust-plugin', '--keep-temp')
-    $fetch = 'terms.tta.or.kr', 'pascal.computer.org', 'stdict.korean.go.kr', 'opendict.korean.go.kr',
+    $fetch = 'terms.tta.or.kr', 'pascal.computer.org', 'stdict.korean.go.kr', 'kdict.korean.go.kr', 'opendict.korean.go.kr',
     'oxfordlearnersdictionaries.com', 'www.oxfordlearnersdictionaries.com' | ForEach-Object { "WebFetch(domain:$_)" }
     $lookup = Join-Path $WorkRoot 'claude-lookup.json'
     $nolookup = Join-Path $WorkRoot 'claude-nolookup.json'
